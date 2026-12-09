@@ -1,20 +1,20 @@
 {
-  "name": "jieba",
-  "package": "jieba",
-  "version": "1.0.0",
-  "title": "مكتبة jieba — مكتبة jieba للغة APL للغة APL",
-  "description": "مكتبة jieba للغة APL. كلمات عربية للغة APL تلف حزمة jieba.",
-  "entry": "jieba_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jieba"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jieba"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jieba"
+ "name": "jieba",
+ "package": "jieba",
+ "version": "1.0.0",
+ "title": "مكتبة jieba للغة APL",
+ "description": "مكتبة jieba للغة APL. كلمات عربية للغة APL تلف حزمة jieba.",
+ "entry": "jieba_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jieba"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jieba"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jieba"
 }
