@@ -3,7 +3,7 @@
  "package": "jieba",
  "version": "1.0.0",
  "title": "مكتبة jieba للغة APL",
- "description": "مكتبة jieba للغة APL. كلمات عربية للغة APL تلف حزمة jieba.",
+ "description": "تقطيع النصوص الصينية إلى كلمات بأسماء عربية: التحليل وكلمات الإيقاف.",
  "entry": "jieba_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
