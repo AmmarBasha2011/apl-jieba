@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة jieba للغة APL
 
 مكتبة jieba للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jieba`.
